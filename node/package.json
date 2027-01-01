@@ -1,0 +1,1 @@
+{"description":"Diversified favorite-side prediction market bot for predicted-predictions-week-01","engines":{"node":">=22"},"name":"rem-prediction-scout","private":true,"scripts":{"bind":"node bind.mjs","live":"node bot.mjs --live","scan":"node bot.mjs"},"type":"module","version":"1.0.0"}
